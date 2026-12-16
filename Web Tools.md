@@ -1,11 +1,13 @@
 Audio to Text:
 ```markdown
 * https://veed.io/tools/audio-to-text
+* 
 ```
 
 Edit Documents:
 ```markdown
 * https://pdffiller.com/
+* 
 ```
 
 Edit Video:
@@ -13,11 +15,13 @@ Edit Video:
 * https://flixier.com/
 * https://invideo.io/tools/video-trimmer/
 * https://tools.rotato.app/trim
+* 
 ```
 
 Password Random Generator:
 ```markdown
 * https://tinyurl.com/passwords-generatororg
+* 
 ```
 
 Save and Share Text or Notes:
@@ -39,12 +43,14 @@ Save and Share Text or Notes:
 * https://copypaste.me
 * https://goonlinetools.com/online-clipboard/
 * https://rustpad.io/
+* 
 ```
 
 Screen Recorder:
 ```markdown
 * https://scre.io/
 * https://panopto.com/record/
+* 
 ```
 
 Host/Store Image Online (Permanently):
@@ -52,6 +58,7 @@ Host/Store Image Online (Permanently):
 * https://imgbb.com/
 * https://8upload.com/
 * https://imgbly.com/
+* 
 ```
 
 Share Files:
@@ -64,11 +71,13 @@ Share Files:
 * https://web.localsend.org/
 * https://pairdrop.net
 * https://toffeeshare.com
+* 
 ```
 
 Temporary email:
 ```markdown
 * https://tempail.com/en
+* 
 ```
 
 URL Shortener:
@@ -76,16 +85,23 @@ URL Shortener:
 * https://kuick.io/url-shortener
 * https://tinyurl.com
 * https://tiny.cc
+* 
 ```
 
 Website to Programmers:
 ```markdown
 * https://github.com/sdmg15/Best-websites-a-programmer-should-visit
+* 
 ```
 
 Audio/Video Downloader:
 ```markdown
 * https://ytdlp.online/
+* https://app.ytdown.to/
+* https://app.ytsave.to/
+* https://savefrom.co.id
+* https://savethevideo.com/dailymotion-downloader
+* 
 ```
 
 Illegal Streaming:
@@ -98,6 +114,7 @@ Illegal Streaming:
 * https://pelotalibrehdtv.live/
 * https://futbollibreoficial.pe/
 * https://futbollibre.mx/
+* 
 ```
 
 ok.ru Downloader:
@@ -107,14 +124,4 @@ ok.ru Downloader:
 * https://getof.net/en/odnoklassniki-video-downloader/
 * https://snapsave.cc/okru-video-downloader/
 * https://vidburner.com/ok-ru-video-downloader/
-```
-
-Dailymotion video downloader:
-```markdown
-* https://savethevideo.com/dailymotion-downloader
-```
-
-Online VPN:
-```markdown
-* https://cdn.blockaway.net
 ```
