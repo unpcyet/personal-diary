@@ -57,7 +57,7 @@ __IDGAF:__
 
 __IGAF:__
 ```markdown
-* Stop stressing. Take a deep breath, relax, let go of all your burdens and pressures, ignore everything, and everything will be fine
+* Stop stressing. Take a deep breath, Relax, Let go of all your burdens and pressures, Put everything aside, and Whatever happens, happens
 * Always do everything naturally (Never force anything, just let everything take its natural course)
 * Always & Only use Logic, Objectivity, Rationality
 * Don’t take criticism from someone you wouldn’t take advice from
