@@ -67,7 +67,7 @@ __Healing by Doing Nothing:__
 * Ishowspeed | Ishowspeed (irl stream in Japan MORIOKA): https://youtube.com/watch?v=ol9DSmr-ipU 🎮 Ishowpeed (irl stream in Singapore): https://youtube.com/watch?v=VnK2QEnDGjw 🎮 Ishowspeed (irl stream in South Korea): https://youtube.com/watch?v=A9_aOWaeCt8 🎮 Ishowspeed (irl stream in Malaysia): https://youtube.com/watch?v=QmMJgqAf_vk
 
 GTA 6 ():  🎮 
-Ishowpeed ():  🎮 
+Ishowspeed ():  🎮 
 ```
 
 __A set of words that can be used to explain something (e.g., what is problem):__
