@@ -17,7 +17,6 @@ __IDGAF:__
 * Fake it till you Make it
 * Character Assassination
 * Professional Playing Victim
-* "It's Not Our Fault"
 * Maling Teriak Maling
 * Alibi/Excuses
 * Coping So Hard
@@ -27,7 +26,7 @@ __IDGAF:__
 * Childish
 * Denial
 * Menghibur Diri
-* Gaslight/Yasslighting
+* Gaslight
 * Strawman
 * Projection
 * Poisoning the well
@@ -37,22 +36,12 @@ __IDGAF:__
 * Whataboutism
 * Damage Control
 * Deflection
-* Vicious Circle
 * Selfish/Egois/Narcissist
 * Dunning Kruger Effect
-* Pura-pura this & Pura-pura that
-* Provokes
 * Bandwagon Effect
 * Virtue Signaling
-* Double Standard
 * Luxury Belief
 * Echo Chamber
-* Privilege
-* Out of Touch
-* This Guilt & That Guilt
-* Kepentingan Agenda/Propaganda
-* Intentional out of context information
-* Tone Policing
 ```
 
 __IGAF:__
@@ -70,6 +59,12 @@ __IGAF:__
 * Known Unknowns (Yang kita tahu kalau kita tidak tahu): Segala sesuatu yang anda sadari belum anda ketahui atau kuasai.
 * Unknown Knowns (Yang tidak kita sadari kalau kita tahu): Pengetahuan bawah sadar, intuisi, atau hal yang sebenarnya anda ketahui cuman pada saat itu anda belum menyadarinya.
 * Unknown Unknowns (Yang tidak kita tahu kalau kita tidak tahu): Titik buta mutlak. Anda bahkan tidak punya bayangan bahwa hal atau masalah tersebut itu ada.
+```
+
+__Healing by Doing Nothing:__
+```markdown
+* GTA 6 | GTA 6 (youtube.com/@BlackToritoTV): youtube.com/playlist?list=PLQpX0psxnGTA 🎮 GTA 6 (youtube.com/@BlackTorito): youtube.com/playlist?list=PLG8-03TPYU-M 🎮 GTA 6 (youtube.com/@PineappleExpressGaming): youtube.com/playlist?list=PLPMn8u-c8fiY
+* Ishowspeed | Ishowspeed (irl stream in Japan 🇯🇵 MORIOKA): youtube.com/watch?v=ol9DSmr-ipU 🎮 Ishowspeed: youtube.com/watch?v=A9_aOWaeCt8 🎮 Ishowspeed: youtube.com/watch?v=QmMJgqAf_vk 🎮 
 ```
 
 __A set of words that can be used to explain something (e.g., what is problem):__
