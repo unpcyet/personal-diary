@@ -20,8 +20,8 @@ https://tools.rotato.app/trim
 
 Youtube Playlist Manager:
 ```markdown
-* Playlist Tidy = https://microsoftedge.microsoft.com/addons/detail/playlist-tidy-multiselec/ladneijiciaeocljkbmhmcbokpdlijhj (Microsoft Edge)
-
+* Playlist Tidy
+* 
 ```
 
 Password Random Generator:
