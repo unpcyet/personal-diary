@@ -63,8 +63,8 @@ __IGAF:__
 
 __Healing by Doing Nothing:__
 ```markdown
-* GTA 6      | GTA 6: youtube.com/@BlackToritoTV = https://youtube.com/playlist?list=PLQpX0psxnGTA 🎮 GTA 6: youtube.com/@BlackTorito = https://youtube.com/playlist?list=PLG8-03TPYU-M 🎮 GTA 6: youtube.com/@PineappleExpressGaming = https://youtube.com/playlist?list=PLPMn8u-c8fiY 🎮 GTA 6: youtube.com/@AsmonTV = https://youtube.com/playlist?list=PLWssm1CvkZqU 🎮 GTA 6:  =  🎮 
-* Ishowspeed | Ishowspeed: irl stream in Japan MORIOKA = https://youtube.com/watch?v=ol9DSmr-ipU 🎮 Ishowpeed: irl stream in Singapore = https://youtube.com/watch?v=VnK2QEnDGjw 🎮 Ishowspeed: irl stream in South Korea = https://youtube.com/watch?v=A9_aOWaeCt8 🎮 Ishowspeed: irl stream in Malaysia = https://youtube.com/watch?v=QmMJgqAf_vk 🎮 Ishowspeed:  =  🎮 
+* GTA 6      | GTA 6: youtube.com/@BlackToritoTV = https://youtube.com/playlist?list=PLQpX0psxnGTA 🎮 GTA 6: youtube.com/@BlackTorito = https://youtube.com/playlist?list=PLG8-03TPYU-M 🎮 GTA 6: youtube.com/@PineappleExpressGaming = https://youtube.com/playlist?list=PLPMn8u-c8fiY 🎮 GTA 6: youtube.com/@AsmonTV = https://youtube.com/playlist?list=PLWssm1CvkZqU 🎮 GTA 6: youtube.com/@ = https://youtube.com/playlist?list= 🎮 
+* Ishowspeed | Ishowspeed: irl stream in Japan MORIOKA = https://youtube.com/watch?v=ol9DSmr-ipU 🎮 Ishowpeed: irl stream in Singapore = https://youtube.com/watch?v=VnK2QEnDGjw 🎮 Ishowspeed: irl stream in South Korea = https://youtube.com/watch?v=A9_aOWaeCt8 🎮 Ishowspeed: irl stream in Malaysia = https://youtube.com/watch?v=QmMJgqAf_vk 🎮 Ishowspeed:  = https://youtube.com/watch?v= 🎮 
 ```
 
 __A set of words that can be used to explain something (e.g., what is problem):__
